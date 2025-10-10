@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pendaftaran Klinik - Jombang</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <div style="background-color:#1f2b32ae; padding: 20px; text-align: center;">
+        <h1>Pendaftaran Klinik - Jombang</h1>
+    </div>
+
+    <!-- Konten Utama -->
+    <div style="padding: 20px;">
+        <h2>FORMULIR SURVEY DASAR</h2>
+
+        <form method="GET">
+            <table>
+                <tr>
+                    <td>Nama Lengkap:</td>
+                    <td><input type="text" name="nama_lengkap" required></td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" name="password" required></td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin:</td>
+                    <td>
+                        <input type="radio" name="jenis_kelamin" value="Laki-laki" required> Laki-laki
+                        <input type="radio" name="jenis_kelamin" value="Perempuan"> Perempuan
+                        <imput type="radio" name="Jenis_Kelamin" value="Bencong">
+
+                        </imput>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Hobi (Pilih):</td>
+                    <td>
+                        <input type="checkbox" name="hobi" value="Membaca"> Membaca<br>
+                        <input type="checkbox" name="hobi" value="Mancing"> Mancing<br>
+                        <input type="checkbox" name="hobi" value="Olahraga"> Olahraga<br>
+                        <input type="checkbox" name="hobi" value="Tidur"> Coding
+                        <input type="checkbox" nama="hobi" value="Makan"> Makan
+                    </td>
+                </tr>
+                <tr>
+                    <td>Asal Kota:</td>
+                    <td>
+                        <select name="asal_kota" required>
+                            <option value="">-- Pilih Kota --</option>
+                            <option value="Jombang">Jombang</option>
+                            <option value="Surabaya">Surabaya</option>
+
+                            <option value="Bandung">Bandung</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Komentar:</td>
+                    <td><textarea name="komentar" rows="4" cols="30"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input type="submit" value="KIRIM DATA (GET)">
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <!-- Jadwal Praktik Dokter -->
+        <h2>Jadwal Dokter</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>Hari</th>
+                <th>Jam Praktik</th>
+            </tr>
+            <tr>
+                <td>Senin</td>
+                <td>08:00 - 12:00</td>
+            </tr>
+            <tr>
+                <td>Rabu</td>
+                <td>13:00 - 17:00</td>
+            </tr>
+            <tr>
+                <td>Jumat</td>
+                <td>06:00 - 00:00</td>
+            </tr>
+        </table>
+
+        <!-- Langkah Pendaftaran -->
+        <h2>Langkah Pendaftaran</h2>
+        <ol>
+            <li>Isi formulir dengan lengkap.</li>
+            <li>Klik tombol "KIRIM DATA (GET)".</li>
+            <li>Tunggu konfirmasi email.</li>
+        </ol>
+    </div>
+
+    <!-- Footer -->
+    <div style="background-color: #cce5ff; padding: 10px; text-align: center;">
+        <p>&copy; 2025 Klinik Jombang</p>
+    </div>
+
+</body>
+</html>
